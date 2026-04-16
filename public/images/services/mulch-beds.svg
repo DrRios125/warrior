@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#111712"/>
+  <rect x="30" y="30" width="1140" height="840" rx="38" fill="#162019" stroke="#2B382E"/>
+  <path d="M94 664C286 596 468 594 652 650C866 714 1020 720 1108 696V842H94V664Z" fill="#233126"/>
+  <path d="M132 702C320 644 480 646 642 698C850 764 1006 766 1108 736V842H94L132 702Z" fill="#314237"/>
+  <path d="M152 650C304 544 518 538 692 620C782 662 874 680 1048 646L982 778C760 820 516 812 258 746L152 650Z" fill="#8C6B35" fill-opacity=".95"/>
+  <path d="M328 566C328 488 382 436 462 436C462 516 414 566 328 566Z" fill="#A6B790"/>
+  <path d="M452 588C452 498 514 444 606 444C606 532 546 588 452 588Z" fill="#92A77C"/>
+  <path d="M580 562C580 488 634 436 714 436C714 514 662 562 580 562Z" fill="#A6B790"/>
+  <path d="M706 590C706 514 760 462 840 462C840 538 788 590 706 590Z" fill="#92A77C"/>
+  <path d="M250 774C462 794 710 792 966 744" stroke="#B89B53" stroke-width="8" stroke-linecap="round" opacity=".35"/>
+  <rect x="86" y="92" width="308" height="40" rx="20" fill="#111712" fill-opacity=".6" stroke="#314237"/>
+  <text x="116" y="119" fill="#F3F0E8" font-size="26" font-family="Arial, sans-serif" letter-spacing="3">MULCH AND BEDS</text>
+</svg>

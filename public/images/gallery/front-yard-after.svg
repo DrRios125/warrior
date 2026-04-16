@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#111712"/>
+  <rect x="30" y="30" width="1140" height="840" rx="38" fill="#162019" stroke="#2B382E"/>
+  <path d="M132 646C292 582 462 580 666 642C848 698 1006 702 1068 678V842H132V646Z" fill="#233126"/>
+  <path d="M168 694C326 630 518 632 694 690C872 750 1006 752 1068 730V842H132L168 694Z" fill="#35503F"/>
+  <path d="M196 754C364 676 618 678 936 748" stroke="#B89B53" stroke-width="12" stroke-linecap="round" opacity=".34"/>
+  <path d="M222 782C420 724 650 724 1000 780" stroke="#B89B53" stroke-width="12" stroke-linecap="round" opacity=".34"/>
+  <path d="M634 364L804 248L958 364V628H634V364Z" fill="#1A241E" stroke="#4D6454" stroke-width="10"/>
+  <path d="M706 308H892V402H706V308Z" fill="#304436"/>
+  <path d="M774 446H848V628H774V446Z" fill="#111712"/>
+  <rect x="86" y="92" width="228" height="40" rx="20" fill="#111712" fill-opacity=".6" stroke="#314237"/>
+  <text x="116" y="119" fill="#F3F0E8" font-size="26" font-family="Arial, sans-serif" letter-spacing="3">FRONT YARD AFTER</text>
+</svg>

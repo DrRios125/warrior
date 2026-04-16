@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#111712"/>
+  <rect x="30" y="30" width="1140" height="840" rx="38" fill="#162019" stroke="#2B382E"/>
+  <path d="M126 678C288 600 476 594 676 650C868 704 1018 704 1082 682V842H126V678Z" fill="#233126"/>
+  <path d="M188 690C334 606 530 606 716 684C886 754 1018 756 1082 734V842H126L188 690Z" fill="#2E4034"/>
+  <path d="M152 654C336 570 534 562 758 604C848 620 938 624 1042 608L930 742C736 762 476 762 266 716L152 654Z" fill="#5E4B2B"/>
+  <path d="M338 618C338 568 374 534 422 534C422 586 388 618 338 618Z" fill="#50694E"/>
+  <path d="M456 632C456 580 492 544 542 544C542 596 506 632 456 632Z" fill="#5C7759"/>
+  <path d="M584 624C584 572 620 536 670 536C670 588 634 624 584 624Z" fill="#50694E"/>
+  <path d="M702 634C702 586 736 552 784 552C784 602 750 634 702 634Z" fill="#5C7759"/>
+  <rect x="86" y="92" width="256" height="40" rx="20" fill="#111712" fill-opacity=".6" stroke="#314237"/>
+  <text x="116" y="119" fill="#F3F0E8" font-size="26" font-family="Arial, sans-serif" letter-spacing="3">BED REFRESH BEFORE</text>
+</svg>

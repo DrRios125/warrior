@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#111712"/>
+  <rect x="30" y="30" width="1140" height="840" rx="38" fill="#162019" stroke="#2B382E"/>
+  <path d="M126 672C304 578 514 584 718 658C886 718 1024 724 1080 704V842H126V672Z" fill="#233126"/>
+  <path d="M182 726C368 652 594 656 790 720C936 768 1028 768 1080 748V842H126L182 726Z" fill="#35503F"/>
+  <path d="M210 618C266 500 362 432 490 406C548 504 568 620 544 738H210V618Z" fill="#233126" stroke="#4E6454" stroke-width="10"/>
+  <path d="M736 560C774 496 836 454 904 438C942 494 956 558 942 626H736V560Z" fill="#233126" stroke="#4E6454" stroke-width="10"/>
+  <path d="M154 782C432 724 784 724 1046 776" stroke="#B89B53" stroke-width="10" stroke-linecap="round" opacity=".3"/>
+  <rect x="86" y="92" width="220" height="40" rx="20" fill="#111712" fill-opacity=".6" stroke="#314237"/>
+  <text x="116" y="119" fill="#F3F0E8" font-size="26" font-family="Arial, sans-serif" letter-spacing="3">CLEANUP AFTER</text>
+</svg>

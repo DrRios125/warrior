@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#111712"/>
+  <rect x="30" y="30" width="1140" height="840" rx="38" fill="#162019" stroke="#2B382E"/>
+  <path d="M126 696C304 592 514 598 718 680C886 748 1024 752 1080 728V842H126V696Z" fill="#233126"/>
+  <path d="M210 618C266 500 362 432 490 406C548 504 568 620 544 738H210V618Z" fill="#233126" stroke="#405043" stroke-width="10"/>
+  <path d="M736 560C774 496 836 454 904 438C942 494 956 558 942 626H736V560Z" fill="#233126" stroke="#405043" stroke-width="10"/>
+  <path d="M594 414C664 444 700 508 674 574C602 546 568 482 594 414Z" fill="#B89B53" fill-opacity=".86"/>
+  <path d="M720 456C790 488 824 552 798 620C726 590 692 526 720 456Z" fill="#F3F0E8" fill-opacity=".3"/>
+  <rect x="86" y="92" width="234" height="40" rx="20" fill="#111712" fill-opacity=".6" stroke="#314237"/>
+  <text x="116" y="119" fill="#F3F0E8" font-size="26" font-family="Arial, sans-serif" letter-spacing="3">CLEANUP BEFORE</text>
+</svg>

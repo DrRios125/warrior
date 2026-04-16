@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#111712"/>
+  <rect x="30" y="30" width="1140" height="840" rx="38" fill="#162019" stroke="#2B382E"/>
+  <path d="M132 668C292 598 462 594 666 664C848 726 1006 730 1068 706V842H132V668Z" fill="#233126"/>
+  <path d="M188 714C338 662 524 662 700 726C876 790 1012 790 1068 766V842H132L188 714Z" fill="#2B3A2F"/>
+  <path d="M634 364L804 248L958 364V628H634V364Z" fill="#1A241E" stroke="#405043" stroke-width="10"/>
+  <path d="M706 308H892V402H706V308Z" fill="#26352B"/>
+  <path d="M774 446H848V628H774V446Z" fill="#111712"/>
+  <path d="M210 748C384 676 624 684 898 746" stroke="#B89B53" stroke-width="12" stroke-linecap="round" opacity=".18"/>
+  <rect x="86" y="92" width="240" height="40" rx="20" fill="#111712" fill-opacity=".6" stroke="#314237"/>
+  <text x="116" y="119" fill="#F3F0E8" font-size="26" font-family="Arial, sans-serif" letter-spacing="3">FRONT YARD BEFORE</text>
+</svg>

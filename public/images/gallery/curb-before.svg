@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#111712"/>
+  <rect x="30" y="30" width="1140" height="840" rx="38" fill="#162019" stroke="#2B382E"/>
+  <path d="M128 668C286 598 470 598 678 664C864 722 1014 720 1072 696V842H128V668Z" fill="#233126"/>
+  <path d="M194 718C350 654 540 654 718 716C888 774 1018 774 1072 752V842H128L194 718Z" fill="#2C3C31"/>
+  <path d="M638 376L810 252L964 376V624H638V376Z" fill="#1A241E" stroke="#405043" stroke-width="10"/>
+  <path d="M724 318H898V404H724V318Z" fill="#26352B"/>
+  <path d="M792 450H856V624H792V450Z" fill="#111712"/>
+  <path d="M220 610C252 530 314 480 388 470C420 544 430 620 416 694H220V610Z" fill="#233126" stroke="#405043" stroke-width="8"/>
+  <rect x="86" y="92" width="206" height="40" rx="20" fill="#111712" fill-opacity=".6" stroke="#314237"/>
+  <text x="116" y="119" fill="#F3F0E8" font-size="26" font-family="Arial, sans-serif" letter-spacing="3">CURB BEFORE</text>
+</svg>

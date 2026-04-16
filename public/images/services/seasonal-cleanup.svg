@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#111712"/>
+  <rect x="30" y="30" width="1140" height="840" rx="38" fill="#162019" stroke="#2B382E"/>
+  <path d="M94 690C292 560 530 578 724 658C906 734 1038 724 1108 692V842H94V690Z" fill="#233126"/>
+  <path d="M180 604C242 486 342 420 468 398C522 494 544 608 522 720H180V604Z" fill="#233126" stroke="#405043" stroke-width="10"/>
+  <path d="M720 526C758 474 816 440 878 426C912 478 926 538 914 600H720V526Z" fill="#233126" stroke="#405043" stroke-width="10"/>
+  <path d="M616 314C690 342 724 406 698 476C622 448 590 386 616 314Z" fill="#B89B53" fill-opacity=".9"/>
+  <path d="M760 360C840 392 878 460 846 544C768 516 730 448 760 360Z" fill="#B89B53" fill-opacity=".75"/>
+  <path d="M566 434C650 466 686 534 654 618C576 590 538 522 566 434Z" fill="#F3F0E8" fill-opacity=".45"/>
+  <path d="M140 770C430 722 792 718 1060 770" stroke="#B89B53" stroke-width="10" stroke-linecap="round" opacity=".25"/>
+  <rect x="86" y="92" width="350" height="40" rx="20" fill="#111712" fill-opacity=".6" stroke="#314237"/>
+  <text x="116" y="119" fill="#F3F0E8" font-size="26" font-family="Arial, sans-serif" letter-spacing="3">SEASONAL CLEANUP</text>
+</svg>

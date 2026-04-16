@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" fill="none">
+  <rect width="1600" height="960" fill="#111712"/>
+  <rect x="40" y="40" width="1520" height="880" rx="44" fill="#162019" stroke="#29362D"/>
+  <path d="M120 630C280 540 460 560 650 620C820 676 1000 688 1200 624C1320 584 1422 540 1480 514V864H120V630Z" fill="#233126"/>
+  <path d="M120 706C340 612 538 620 726 676C940 742 1152 746 1480 642V864H120V706Z" fill="#2B3A2F"/>
+  <path d="M962 445L1110 332L1250 445V620H962V445Z" fill="#1A241E" stroke="#405043" stroke-width="10"/>
+  <path d="M1028 382H1188V472H1028V382Z" fill="#26352B"/>
+  <path d="M1086 495H1160V620H1086V495Z" fill="#111712"/>
+  <path d="M312 516C344 454 392 416 450 402C476 450 486 508 476 576H312V516Z" fill="#233126" stroke="#405043" stroke-width="8"/>
+  <path d="M1310 540C1342 478 1390 438 1448 426C1474 474 1484 532 1474 600H1310V540Z" fill="#233126" stroke="#405043" stroke-width="8"/>
+  <path d="M200 784H1410" stroke="#59715F" stroke-width="12" stroke-linecap="round" opacity=".35"/>
+  <path d="M240 760C510 694 878 694 1360 760" stroke="#B89B53" stroke-width="10" stroke-linecap="round" opacity=".28"/>
+  <rect x="120" y="118" width="300" height="42" rx="21" fill="#111712" fill-opacity=".6" stroke="#314237"/>
+  <text x="150" y="146" fill="#F3F0E8" font-size="28" font-family="Arial, sans-serif" letter-spacing="3">HERO PLACEHOLDER</text>
+</svg>

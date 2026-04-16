@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#111712"/>
+  <rect x="32" y="32" width="1136" height="836" rx="40" fill="#162019" stroke="#2B382E"/>
+  <path d="M156 146H1046" stroke="#314237" stroke-width="2"/>
+  <path d="M156 278H1046" stroke="#314237" stroke-width="2"/>
+  <path d="M156 410H1046" stroke="#314237" stroke-width="2"/>
+  <path d="M156 542H1046" stroke="#314237" stroke-width="2"/>
+  <path d="M156 674H1046" stroke="#314237" stroke-width="2"/>
+  <path d="M156 806H1046" stroke="#314237" stroke-width="2"/>
+  <path d="M156 146V806" stroke="#314237" stroke-width="2"/>
+  <path d="M334 146V806" stroke="#314237" stroke-width="2"/>
+  <path d="M512 146V806" stroke="#314237" stroke-width="2"/>
+  <path d="M690 146V806" stroke="#314237" stroke-width="2"/>
+  <path d="M868 146V806" stroke="#314237" stroke-width="2"/>
+  <path d="M1046 146V806" stroke="#314237" stroke-width="2"/>
+  <circle cx="612" cy="474" r="182" fill="#B89B53" fill-opacity=".08" stroke="#B89B53" stroke-width="10"/>
+  <circle cx="612" cy="474" r="12" fill="#B89B53"/>
+  <circle cx="452" cy="390" r="9" fill="#F3F0E8" fill-opacity=".8"/>
+  <circle cx="742" cy="338" r="9" fill="#F3F0E8" fill-opacity=".8"/>
+  <circle cx="804" cy="548" r="9" fill="#F3F0E8" fill-opacity=".8"/>
+  <circle cx="468" cy="612" r="9" fill="#F3F0E8" fill-opacity=".8"/>
+  <path d="M612 474L742 338" stroke="#B89B53" stroke-width="4" opacity=".5"/>
+  <path d="M612 474L804 548" stroke="#B89B53" stroke-width="4" opacity=".5"/>
+  <path d="M612 474L468 612" stroke="#B89B53" stroke-width="4" opacity=".5"/>
+  <path d="M612 474L452 390" stroke="#B89B53" stroke-width="4" opacity=".5"/>
+  <rect x="86" y="92" width="328" height="40" rx="20" fill="#111712" fill-opacity=".6" stroke="#314237"/>
+  <text x="116" y="119" fill="#F3F0E8" font-size="26" font-family="Arial, sans-serif" letter-spacing="3">SERVICE AREA PLACEHOLDER</text>
+</svg>
