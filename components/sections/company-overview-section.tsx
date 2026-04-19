@@ -38,7 +38,7 @@ export function CompanyOverviewSection() {
           </article>
           <article className="surface-card relative min-h-[320px] overflow-hidden sm:min-h-[420px]">
             <Image
-              src="/images/gallery/IMG_9362.jpeg"
+              src="/images/gallery/Dependable.jpg"
               alt="Freshly maintained backyard lawn in the Warrior Landscaping service area"
               fill
               sizes="(max-width: 1024px) 100vw, 46vw"

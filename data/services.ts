@@ -8,7 +8,7 @@ export const featuredServices: Service[] = [
     description:
       "Consistent mowing, trimming, edging, and cleanup for homeowners who want dependable curb appeal without chasing down a crew.",
     icon: "mower",
-    image: "/images/gallery/IMG_9354.jpeg",
+    image: "/images/gallery/Lawn Mowing.jpg",
     bullets: [
       "Scheduled mowing and trimming",
       "Clean edging and blow-off",
@@ -38,7 +38,7 @@ export const featuredServices: Service[] = [
     description:
       "Mulch installation and flower bed touch-ups that improve curb appeal and give the front of the property a stronger, more intentional presentation.",
     icon: "mulch",
-    image: "/images/gallery/IMG_9408.jpeg",
+    image: "/images/gallery/Mulch.jpg",
     bullets: [
       "Fresh mulch installation",
       "Bed cleanup and edge definition",

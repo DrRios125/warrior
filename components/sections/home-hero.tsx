@@ -58,7 +58,7 @@ export function HomeHero() {
         <div className="surface-card mt-10 overflow-hidden">
           <div className="relative min-h-[340px] sm:min-h-[460px]">
             <Image
-              src="/images/gallery/IMG_9354.jpeg"
+              src="/images/gallery/Main.jpg"
               alt="Warrior Landscaping lawn care work in Forney"
               fill
               priority
